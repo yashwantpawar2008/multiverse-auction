@@ -1,0 +1,16 @@
+{
+  "name": "Multiverse Auction 3D",
+  "short_name": "MV Auction",
+  "description": "3D Comic-Multiverse Live Multiplayer Card Auction & Arena Clash Game",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#04060d",
+  "theme_color": "#f59e0b",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
