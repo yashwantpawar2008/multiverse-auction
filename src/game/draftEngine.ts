@@ -185,7 +185,11 @@ export function createMatchState(opts: {
   };
 
   if (state.phase === 'DRAFT') {
-    dealOpeningHands(state);
+    for (const p of state.players) {
+      p.choices = rollHeroChoices(new Set(), p.budget, state.teamSize, state.difficulty);
+    }
+    state.turnPlayerId = state.mode === 'PASS_PLAY' ? state.players[0].id : null;
+    state.turnEndsAt = Date.now() + state.turnSeconds * 1000;
     pushOrganizer(
       state,
       `⚠️ ${preset.label}! Threat Level ${threatLevel} — ${bosses.length} Bosses incoming! Draft 5 heroes on $${preset.budget}.`,
