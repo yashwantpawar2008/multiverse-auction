@@ -1,9 +1,9 @@
 import QRCode from 'qrcode';
 
-export async function generateJoinQR(url: string): Promise<string> {
+export async function makeQR(url: string): Promise<string> {
   try {
     return await QRCode.toDataURL(url, {
-      width: 220,
+      width: 210,
       margin: 1,
       color: { dark: '#020617', light: '#f8fafc' }
     });
